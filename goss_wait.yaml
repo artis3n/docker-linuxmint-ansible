@@ -1,0 +1,4 @@
+# dgoss retries this for up to 30s before running goss.yaml, so the tests wait for systemd to boot
+command:
+  systemctl status --no-pager:
+    exit-status: 0
