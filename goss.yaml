@@ -1,0 +1,13 @@
+file:
+  /etc/os-release:
+    exists: true
+    contents:
+    - NAME="Linux Mint"
+    - UBUNTU_CODENAME=
+command:
+  ansible --version:
+    exit-status: 0
+    stdout:
+    - executable location = /usr/local/bin/ansible
+  systemctl status --no-pager:
+    exit-status: 0
