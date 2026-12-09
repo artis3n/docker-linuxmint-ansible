@@ -1,6 +1,6 @@
 # Ubuntu plus Mint's repo and base-files, which provides Mint's os-release.
 # New Mint release: update both ARGs (Mint 22.3 = Ubuntu 24.04 + zena).
-ARG UBUNTU_VERSION=24.04
+ARG UBUNTU_VERSION=26.04
 FROM ubuntu:${UBUNTU_VERSION}
 
 ARG MINT_CODENAME=zena
