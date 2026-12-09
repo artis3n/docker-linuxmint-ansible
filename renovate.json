@@ -8,6 +8,12 @@
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions Updates",
       "groupSlug": "github-actions"
+    },
+    {
+      "description": "The Ubuntu base must match the Mint release, so update it by hand with MINT_CODENAME",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ubuntu"],
+      "enabled": false
     }
   ]
 }
